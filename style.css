@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;0,900;1,300&display=swap');
+                        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;0,900;1,300&display=swap');
 
 * {
     margin: 0;
@@ -173,4 +173,94 @@ footer {
     color: white;
     text-align: center;
     font-size: 18px;
+}
+
+/* Responsive Design for Phones */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .section1 {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 20px;
+        gap: 30px;
+    }
+
+    .content1 {
+        width: 100%;
+    }
+
+    .content1 h1 {
+        font-size: 36px;
+    }
+
+    #firstImg {
+        width: 100%;
+        height: auto;
+    }
+
+    .section2 {
+        padding: 50px 20px;
+        gap: 30px;
+    }
+
+    .section2 h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        width: 140px;
+    }
+
+    .cards img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .cards p {
+        font-size: 16px;
+    }
+
+    .section3 {
+        padding: 60px 25px;
+    }
+
+    .section3 p {
+        font-size: 24px;
+    }
+
+    .section3 h5 {
+        font-size: 18px;
+    }
+
+    .section4 {
+        padding: 50px 20px;
+    }
+
+    .section4 div {
+        padding: 30px;
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .section4 h4,
+    .section4 p {
+        width: 100%;
+    }
+
+    footer {
+        padding: 25px;
+        font-size: 16px;
+    }
 }
